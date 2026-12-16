@@ -1,2 +1,4 @@
-#include "../../Flutter/Flutter-Debug.xcconfig"
+// Flutter re-adds Pods includes to Flutter-Debug.xcconfig. Include generated
+// Flutter settings directly so Runner applies Pods only from Runner-Debug.xcconfig.
+#include "../../Flutter/ephemeral/Flutter-Generated.xcconfig"
 #include "Warnings.xcconfig"

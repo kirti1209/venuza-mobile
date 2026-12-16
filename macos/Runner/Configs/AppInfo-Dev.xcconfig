@@ -1,0 +1,4 @@
+#include "AppInfo.xcconfig"
+
+APP_DISPLAY_NAME = Venuza Dev
+PRODUCT_BUNDLE_IDENTIFIER = com.venuza.app.dev
