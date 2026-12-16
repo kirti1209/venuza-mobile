@@ -1,0 +1,212 @@
+{
+  "app": {
+    "name": "Venuza",
+    "tagline": "Book Your Seat. Experience Your View."
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "tickets": "My Tickets",
+    "favorites": "Favorites",
+    "profile": "Profile"
+  },
+  "common": {
+    "continueAction": "Continue",
+    "skip": "Skip",
+    "allow": "Allow",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "retry": "Retry",
+    "save": "Save",
+    "share": "Share",
+    "search": "Search",
+    "close": "Close",
+    "back": "Back",
+    "done": "Done",
+    "loading": "Loading…",
+    "errorGeneric": "Something went wrong.",
+    "offline": "You're offline.",
+    "empty": "Nothing here yet.",
+    "seeAll": "See all",
+    "logout": "Log out",
+    "delete": "Delete",
+    "undo": "Undo",
+    "pay": "Pay",
+    "next": "Next",
+    "getStarted": "Get started"
+  },
+  "splash": {
+    "title": "Venuza",
+    "tagline": "Book Your Seat. Experience Your View."
+  },
+  "onboarding": {
+    "step1Title": "Discover live experiences",
+    "step1Body": "Find concerts, sports, and shows near you.",
+    "step2Title": "Choose your perfect seat",
+    "step2Body": "Explore sections and lock in the view you want.",
+    "step3Title": "Preview your sightline",
+    "step3Body": "See section-level previews before you book.",
+    "sectionPreviewLabel": "SECTION PREVIEW · SEC A4"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to continue booking.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Join Venuza in a few steps.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "phoneLabel": "Phone number",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "createAccount": "Create account",
+    "otpTitle": "Phone verification",
+    "otpSubtitle": "Enter the 6-digit code we sent you.",
+    "otpResend": "Resend code",
+    "forgotTitle": "Reset password",
+    "forgotIdentify": "Enter your account email or phone.",
+    "forgotCode": "Enter the verification code.",
+    "forgotNewPassword": "Choose a new password.",
+    "forgotDone": "Your password has been updated."
+  },
+  "location": {
+    "title": "Enable location",
+    "subtitle": "We'll show events and venues near you.",
+    "selectCity": "Or choose your city",
+    "allowLocation": "Allow location",
+    "deniedTitle": "Location access denied",
+    "deniedBody": "You can still browse by selecting a city."
+  },
+  "home": {
+    "welcome": "Welcome to $name",
+    "foundationReady": "Ticket booking foundation is ready.",
+    "sightlineBanner": "Preview your seat view",
+    "sellingFast": "Selling fast"
+  },
+  "explore": {
+    "title": "Explore",
+    "searchHint": "Search events, venues, artists",
+    "recentSearches": "Recent searches",
+    "filters": "Filters",
+    "sort": "Sort",
+    "emptyTitle": "No events found",
+    "emptyBody": "Try a different search or clear filters.",
+    "errorTitle": "Couldn't load events",
+    "errorBody": "Check your connection and try again."
+  },
+  "favorites": {
+    "title": "Favorites",
+    "emptyTitle": "No favorites yet",
+    "emptyBody": "Save events you love to find them later.",
+    "removeTitle": "Remove favorite?",
+    "removeBody": "This event will be removed from your favorites.",
+    "removedToast": "Removed from favorites"
+  },
+  "tickets": {
+    "title": "My Tickets",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "cancelled": "Cancelled",
+    "emptyUpcoming": "No upcoming tickets",
+    "bookingDetails": "Booking details",
+    "cancellationPolicy": "Cancellation policy",
+    "cancelBooking": "Cancel booking",
+    "confirmRefund": "Confirm refund",
+    "refundInitiated": "Refund initiated"
+  },
+  "profile": {
+    "title": "Profile",
+    "settings": "Settings",
+    "editProfile": "Edit profile",
+    "notifications": "Notifications",
+    "help": "Help & support",
+    "legal": "Legal",
+    "logoutConfirmTitle": "Log out?",
+    "logoutConfirmBody": "You'll need to sign in again to book tickets.",
+    "deleteAccountTitle": "Delete account?",
+    "deleteAccountBody": "This action cannot be undone."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "emptyTitle": "You're all caught up",
+    "emptyBody": "New updates about your bookings will show up here.",
+    "markAllRead": "Mark all as read"
+  },
+  "eventDetails": {
+    "title": "Event details",
+    "selectTier": "Select ticket tier",
+    "fromPrice": "From $price",
+    "viewSeats": "View seats",
+    "sightlinePreview": "Sightline preview",
+    "sectionPreviewLabel": "SECTION PREVIEW · SEC A4"
+  },
+  "seating": {
+    "title": "Select seats",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resetView": "Reset view",
+    "selectedCount": "$count selected",
+    "total": "Total",
+    "continueToPreview": "Preview seat view",
+    "confirmSeat": "Confirm seat",
+    "available": "Available",
+    "selected": "Selected",
+    "occupied": "Occupied",
+    "reserved": "Reserved",
+    "premium": "Premium",
+    "unavailable": "Unavailable"
+  },
+  "seatView": {
+    "title": "Seat view preview",
+    "sectionA4": "Sec A4",
+    "corpBoxB2": "Corp Box B2",
+    "sectionPreviewLabel": "SECTION PREVIEW · SEC A4",
+    "pitchDistance": "Pitch distance",
+    "elevationAngle": "Elevation angle"
+  },
+  "booking": {
+    "summaryTitle": "Booking summary",
+    "promoCode": "Promo code",
+    "applyPromo": "Apply",
+    "subtotal": "Subtotal",
+    "convenienceFee": "Convenience fee",
+    "gst": "GST",
+    "discount": "Discount",
+    "totalPayable": "Total payable",
+    "proceedToPay": "Proceed to pay"
+  },
+  "payment": {
+    "title": "Payment",
+    "upi": "UPI",
+    "card": "Card",
+    "netbanking": "Netbanking",
+    "payAmount": "Pay $amount",
+    "processing": "Processing payment…",
+    "pending": "Payment pending",
+    "failed": "Payment failed",
+    "retryPayment": "Retry payment"
+  },
+  "confirmation": {
+    "title": "Booking confirmed",
+    "bookingRef": "Booking ref",
+    "addToCalendar": "Add to calendar",
+    "shareBooking": "Share",
+    "viewTicket": "View QR ticket"
+  },
+  "digitalTicket": {
+    "title": "Digital ticket",
+    "saveOffline": "Save offline",
+    "sharePass": "Share pass",
+    "gate": "Gate",
+    "section": "Section",
+    "row": "Row",
+    "seat": "Seat"
+  },
+  "status": {
+    "confirmed": "Confirmed",
+    "refunded": "Refunded",
+    "cancelled": "Cancelled",
+    "sellingFast": "Selling fast",
+    "paid": "Paid"
+  }
+}
