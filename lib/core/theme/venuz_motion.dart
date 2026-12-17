@@ -12,4 +12,9 @@ abstract final class VenuzaMotion {
 
   /// Interactive press scale for buttons.
   static const double pressScale = 0.95;
+
+  /// Splash emblem pulse from the design reference.
+  static const Duration splashPulse = Duration(milliseconds: 2800);
+  static const double splashPulseScale = 1.035;
+  static const double splashPulseMinOpacity = 0.92;
 }

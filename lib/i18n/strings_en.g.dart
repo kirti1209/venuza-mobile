@@ -192,8 +192,38 @@ class Translations$splash$en {
 	/// en: 'Venuza'
 	String get title => 'Venuza';
 
-	/// en: 'Book Your Seat. Experience Your View.'
-	String get tagline => 'Book Your Seat. Experience Your View.';
+	/// en: '360° Sightline Engine'
+	String get badge => '360° Sightline Engine';
+
+	/// en: 'Book Your Seat. '
+	String get taglineLead => 'Book Your Seat. ';
+
+	/// en: 'Experience Your View.'
+	String get taglineAccent => 'Experience Your View.';
+
+	/// en: 'v$version'
+	String version({required Object version}) => 'v${version}';
+
+	/// en: 'Stadiums'
+	String get venueStadiums => 'Stadiums';
+
+	/// en: 'Concerts'
+	String get venueConcerts => 'Concerts';
+
+	/// en: 'Cinema'
+	String get venueCinema => 'Cinema';
+
+	/// en: 'Stage'
+	String get venueStage => 'Stage';
+
+	/// en: 'PREPARING LIVE VENUES'
+	String get loadingLabel => 'PREPARING LIVE VENUES';
+
+	/// en: 'Loading venues'
+	String get loadingSemantics => 'Loading venues';
+
+	/// en: 'Curated live sports, concerts & cinema'
+	String get footer => 'Curated live sports, concerts & cinema';
 }
 
 // Path: onboarding
@@ -204,26 +234,128 @@ class Translations$onboarding$en {
 
 	// Translations
 
-	/// en: 'Discover live experiences'
-	String get step1Title => 'Discover live experiences';
+	/// en: '$current / $total'
+	String stepLabel({required Object current, required Object total}) => '${current} / ${total}';
 
-	/// en: 'Find concerts, sports, and shows near you.'
-	String get step1Body => 'Find concerts, sports, and shows near you.';
+	/// en: 'Skip'
+	String get skip => 'Skip';
 
-	/// en: 'Choose your perfect seat'
-	String get step2Title => 'Choose your perfect seat';
+	/// en: 'Next'
+	String get next => 'Next';
 
-	/// en: 'Explore sections and lock in the view you want.'
-	String get step2Body => 'Explore sections and lock in the view you want.';
+	/// en: 'Get Started'
+	String get getStarted => 'Get Started';
 
-	/// en: 'Preview your sightline'
-	String get step3Title => 'Preview your sightline';
+	/// en: 'Auto-swiping · Swipe or tap'
+	String get autoSwipeHint => 'Auto-swiping · Swipe or tap';
 
-	/// en: 'See section-level previews before you book.'
-	String get step3Body => 'See section-level previews before you book.';
+	/// en: 'Swipe or tap'
+	String get manualSwipeHint => 'Swipe or tap';
 
-	/// en: 'SECTION PREVIEW · SEC A4'
-	String get sectionPreviewLabel => 'SECTION PREVIEW · SEC A4';
+	/// en: 'Swipe to review'
+	String get finalPageHint => 'Swipe to review';
+
+	/// en: 'Step $current of $total'
+	String progressLabel({required Object current, required Object total}) => 'Step ${current} of ${total}';
+
+	/// en: 'DISCOVER LIVE'
+	String get step1Eyebrow => 'DISCOVER LIVE';
+
+	/// en: 'Find the night you want to see.'
+	String get step1Title => 'Find the night\nyou want to see.';
+
+	/// en: 'Browse stadiums, concerts, cinema, and stage events near you.'
+	String get step1Body => 'Browse stadiums, concerts, cinema, and stage events near you.';
+
+	/// en: 'Live Tonight · Arena'
+	String get step1Badge => 'Live Tonight · Arena';
+
+	/// en: 'Doors Open'
+	String get step1Status => 'Doors Open';
+
+	/// en: 'Venue'
+	String get step1Stat1Label => 'Venue';
+
+	/// en: 'City Arena'
+	String get step1Stat1Value => 'City Arena';
+
+	/// en: 'Start'
+	String get step1Stat2Label => 'Start';
+
+	/// en: '7:30 PM'
+	String get step1Stat2Value => '7:30 PM';
+
+	/// en: 'From'
+	String get step1Stat3Label => 'From';
+
+	/// en: '₹1,499'
+	String get step1Stat3Value => '₹1,499';
+
+	/// en: 'CHOOSE YOUR SEAT'
+	String get step2Eyebrow => 'CHOOSE YOUR SEAT';
+
+	/// en: 'Lock the section that fits you.'
+	String get step2Title => 'Lock the section\nthat fits you.';
+
+	/// en: 'Compare rows, prices, and sightlines before you book.'
+	String get step2Body => 'Compare rows, prices, and sightlines before you book.';
+
+	/// en: 'Seat Map · Sec A4'
+	String get step2Badge => 'Seat Map · Sec A4';
+
+	/// en: 'Available'
+	String get step2Status => 'Available';
+
+	/// en: 'Section'
+	String get step2Stat1Label => 'Section';
+
+	/// en: 'A4 Lower'
+	String get step2Stat1Value => 'A4 Lower';
+
+	/// en: 'Row'
+	String get step2Stat2Label => 'Row';
+
+	/// en: '12'
+	String get step2Stat2Value => '12';
+
+	/// en: 'Seats'
+	String get step2Stat3Label => 'Seats';
+
+	/// en: '18 · 19'
+	String get step2Stat3Value => '18 · 19';
+
+	/// en: 'SEE BEFORE YOU BOOK'
+	String get step3Eyebrow => 'SEE BEFORE YOU BOOK';
+
+	/// en: 'Know your view before you commit.'
+	String get step3Title => 'Know your view\nbefore you commit.';
+
+	/// en: 'Inspect actual section sightlines, field distance, and viewing angles before checking out.'
+	String get step3Body => 'Inspect actual section sightlines, field distance, and viewing angles before checking out.';
+
+	/// en: 'Sightline Preview · Sec A4'
+	String get step3Badge => 'Sightline Preview · Sec A4';
+
+	/// en: 'Unobstructed'
+	String get step3Status => 'Unobstructed';
+
+	/// en: 'Distance'
+	String get step3Stat1Label => 'Distance';
+
+	/// en: '42m to Pitch'
+	String get step3Stat1Value => '42m to Pitch';
+
+	/// en: 'Angle'
+	String get step3Stat2Label => 'Angle';
+
+	/// en: '18° Elevation'
+	String get step3Stat2Value => '18° Elevation';
+
+	/// en: 'Seat'
+	String get step3Stat3Label => 'Seat';
+
+	/// en: 'Row 12 · #18'
+	String get step3Stat3Value => 'Row 12 · #18';
 }
 
 // Path: auth
@@ -796,14 +928,58 @@ extension on Translations {
 			'common.next' => 'Next',
 			'common.getStarted' => 'Get started',
 			'splash.title' => 'Venuza',
-			'splash.tagline' => 'Book Your Seat. Experience Your View.',
-			'onboarding.step1Title' => 'Discover live experiences',
-			'onboarding.step1Body' => 'Find concerts, sports, and shows near you.',
-			'onboarding.step2Title' => 'Choose your perfect seat',
-			'onboarding.step2Body' => 'Explore sections and lock in the view you want.',
-			'onboarding.step3Title' => 'Preview your sightline',
-			'onboarding.step3Body' => 'See section-level previews before you book.',
-			'onboarding.sectionPreviewLabel' => 'SECTION PREVIEW · SEC A4',
+			'splash.badge' => '360° Sightline Engine',
+			'splash.taglineLead' => 'Book Your Seat. ',
+			'splash.taglineAccent' => 'Experience Your View.',
+			'splash.version' => ({required Object version}) => 'v${version}',
+			'splash.venueStadiums' => 'Stadiums',
+			'splash.venueConcerts' => 'Concerts',
+			'splash.venueCinema' => 'Cinema',
+			'splash.venueStage' => 'Stage',
+			'splash.loadingLabel' => 'PREPARING LIVE VENUES',
+			'splash.loadingSemantics' => 'Loading venues',
+			'splash.footer' => 'Curated live sports, concerts & cinema',
+			'onboarding.stepLabel' => ({required Object current, required Object total}) => '${current} / ${total}',
+			'onboarding.skip' => 'Skip',
+			'onboarding.next' => 'Next',
+			'onboarding.getStarted' => 'Get Started',
+			'onboarding.autoSwipeHint' => 'Auto-swiping · Swipe or tap',
+			'onboarding.manualSwipeHint' => 'Swipe or tap',
+			'onboarding.finalPageHint' => 'Swipe to review',
+			'onboarding.progressLabel' => ({required Object current, required Object total}) => 'Step ${current} of ${total}',
+			'onboarding.step1Eyebrow' => 'DISCOVER LIVE',
+			'onboarding.step1Title' => 'Find the night\nyou want to see.',
+			'onboarding.step1Body' => 'Browse stadiums, concerts, cinema, and stage events near you.',
+			'onboarding.step1Badge' => 'Live Tonight · Arena',
+			'onboarding.step1Status' => 'Doors Open',
+			'onboarding.step1Stat1Label' => 'Venue',
+			'onboarding.step1Stat1Value' => 'City Arena',
+			'onboarding.step1Stat2Label' => 'Start',
+			'onboarding.step1Stat2Value' => '7:30 PM',
+			'onboarding.step1Stat3Label' => 'From',
+			'onboarding.step1Stat3Value' => '₹1,499',
+			'onboarding.step2Eyebrow' => 'CHOOSE YOUR SEAT',
+			'onboarding.step2Title' => 'Lock the section\nthat fits you.',
+			'onboarding.step2Body' => 'Compare rows, prices, and sightlines before you book.',
+			'onboarding.step2Badge' => 'Seat Map · Sec A4',
+			'onboarding.step2Status' => 'Available',
+			'onboarding.step2Stat1Label' => 'Section',
+			'onboarding.step2Stat1Value' => 'A4 Lower',
+			'onboarding.step2Stat2Label' => 'Row',
+			'onboarding.step2Stat2Value' => '12',
+			'onboarding.step2Stat3Label' => 'Seats',
+			'onboarding.step2Stat3Value' => '18 · 19',
+			'onboarding.step3Eyebrow' => 'SEE BEFORE YOU BOOK',
+			'onboarding.step3Title' => 'Know your view\nbefore you commit.',
+			'onboarding.step3Body' => 'Inspect actual section sightlines, field distance, and viewing angles before checking out.',
+			'onboarding.step3Badge' => 'Sightline Preview · Sec A4',
+			'onboarding.step3Status' => 'Unobstructed',
+			'onboarding.step3Stat1Label' => 'Distance',
+			'onboarding.step3Stat1Value' => '42m to Pitch',
+			'onboarding.step3Stat2Label' => 'Angle',
+			'onboarding.step3Stat2Value' => '18° Elevation',
+			'onboarding.step3Stat3Label' => 'Seat',
+			'onboarding.step3Stat3Value' => 'Row 12 · #18',
 			'auth.loginTitle' => 'Welcome back',
 			'auth.loginSubtitle' => 'Sign in to continue booking.',
 			'auth.registerTitle' => 'Create your account',

@@ -23,6 +23,13 @@ abstract final class VenuzaTypography {
   }
 
   // Display / headlines
+  static TextStyle get displayLg => _token(
+    size: 40,
+    weight: FontWeight.w700,
+    height: 44,
+    letterSpacing: -0.75,
+  );
+
   static TextStyle get displayLgMobile => _token(
     size: 28,
     weight: FontWeight.w700,
@@ -55,6 +62,8 @@ abstract final class VenuzaTypography {
       _token(size: 16, weight: FontWeight.w600, height: 22);
 
   // Body
+  static const FontWeight medium = FontWeight.w500;
+
   static TextStyle get bodyLg =>
       _token(size: 16, weight: FontWeight.w400, height: 24);
 
@@ -77,6 +86,9 @@ abstract final class VenuzaTypography {
 
   static TextStyle get labelSm =>
       _token(size: 11, weight: FontWeight.w600, height: 14, letterSpacing: 0.4);
+
+  /// Splash loading label tracking from the splash reference (`tracking-wider`).
+  static const double splashLoadingTracking = 0.55;
 
   // Mono
   static TextStyle get monoMd => _token(

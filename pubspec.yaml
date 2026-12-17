@@ -54,6 +54,9 @@ dependencies:
   slang: ^4.19.4
   slang_flutter: ^4.19.0
 
+  # Native launch screen preservation until the Flutter splash is ready.
+  flutter_native_splash: ^2.4.8
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -65,6 +68,8 @@ dev_dependencies:
   injectable_generator: ^2.8.1
   freezed: ^3.2.3
   json_serializable: ^6.11.1
+  flutter_launcher_icons: ^0.14.4
+  bloc_test: ^10.0.1
 
 # For information on the generic Dart part of this package, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -76,3 +81,32 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - assets/venuza_app_icon.jpeg
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/venuza_launcher_icon.png
+  adaptive_icon_background: "#0E121B"
+  adaptive_icon_foreground: assets/images/venuza_launcher_icon.png
+  adaptive_icon_foreground_inset: 16
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  background_color_ios: "#0E121B"
+  macos:
+    generate: true
+    image_path: assets/images/venuza_launcher_icon.png
+
+flutter_native_splash:
+  color: "#111319"
+  android: true
+  ios: true
+  web: false
+  fullscreen: false
+  android_12:
+    color: "#111319"
+    image: assets/images/splash_native_blank.png
+    icon_background_color: "#111319"
