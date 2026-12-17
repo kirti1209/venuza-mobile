@@ -1,4 +1,5 @@
 import 'package:flutter/widgets.dart';
+import 'package:flutter_native_splash/flutter_native_splash.dart';
 
 import '../../core/config/env_config.dart';
 import '../../core/di/injection.dart';
@@ -10,7 +11,8 @@ Future<void> bootstrap({AppEnvironment? environment}) async {
   if (environment != null) {
     EnvConfig.initialize(environment);
   }
-  WidgetsFlutterBinding.ensureInitialized();
+  final widgetsBinding = WidgetsFlutterBinding.ensureInitialized();
+  FlutterNativeSplash.preserve(widgetsBinding: widgetsBinding);
   await LocaleSettings.useDeviceLocale();
   await configureDependencies();
   runApp(const App());

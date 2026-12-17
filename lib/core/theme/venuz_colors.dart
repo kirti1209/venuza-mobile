@@ -55,6 +55,35 @@ abstract final class VenuzaColors {
   static const Color scrim = Color(0xB3000000); // #000000 @ 70%
   static const Color notificationDot = primary;
 
+  // Splash reference translucency
+  static const double splashRingOuterOpacity = 0.40;
+  static const double splashRingInnerOpacity = 0.25;
+  static const double splashLogoBorderOpacity = 0.40;
+  static const double splashGlowOpacity = 0.10;
+  static const double onboardingProgressInactiveOpacity = 0.35;
+
+  static Color get splashRingOuter =>
+      outlineVariant.withValues(alpha: splashRingOuterOpacity);
+
+  static Color get splashRingInner =>
+      secondary.withValues(alpha: splashRingInnerOpacity);
+
+  static Color get splashLogoBorder =>
+      primary.withValues(alpha: splashLogoBorderOpacity);
+
+  static Color get splashGlowPrimary =>
+      primary.withValues(alpha: splashGlowOpacity);
+
+  static Color get splashGlowSecondary =>
+      secondary.withValues(alpha: splashGlowOpacity);
+
+  static Color get transparent => background.withValues(alpha: 0);
+
+  static Color get splashGlowClear => transparent;
+
+  static Color get onboardingProgressInactive =>
+      primary.withValues(alpha: onboardingProgressInactiveOpacity);
+
   /// Material 3 [ColorScheme] for the dark-first Venuza theme.
   static const ColorScheme darkColorScheme = ColorScheme(
     brightness: Brightness.dark,

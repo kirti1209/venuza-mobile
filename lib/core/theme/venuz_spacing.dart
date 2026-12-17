@@ -1,5 +1,7 @@
 /// Spacing scale on a 4dp / 8dp grid (design freeze `v2.4.0`).
 abstract final class VenuzaSpacing {
+  static const double hairline = 1;
+  static const double minTapTarget = 48;
   static const double gutterXs = 4;
   static const double gutterSm = 8;
   static const double gutterMd = 12;
@@ -17,4 +19,44 @@ abstract final class VenuzaSpacing {
   /// Bottom nav horizontal / vertical padding (before safe area).
   static const double bottomNavHorizontal = 8;
   static const double bottomNavVertical = 8;
+
+  /// Splash screen layout tokens from the design freeze.
+  static const double splashLogoTile = 96;
+  static const double splashLogoTileCompact = 80;
+  static const double splashRingInner = 128;
+  static const double splashRingInnerCompact = 108;
+  static const double splashRingOuter = 176;
+  static const double splashRingOuterCompact = 148;
+  static const double splashRingStroke = 1;
+  static const double splashLogoBorder = 1;
+  static const double splashBadgeDot = 6;
+  static const double splashProgressWidth = 224;
+  static const double splashProgressHeight = 6;
+  static const double splashProgressFill = 0.56;
+  static const double splashContentMaxWidth = 320;
+  static const double splashTaglineMaxWidth = 280;
+  static const double splashCompactHeight = 700;
+  static const double splashPillMaxWidth = 300;
+  static const double splashGlowPrimary = 380;
+  static const double splashGlowSecondary = 260;
+  static const double splashGlowPrimaryOffset = 96;
+
+  /// Onboarding layout tokens from the design reference.
+  static const double onboardingProgressHeight = 4;
+  static const double onboardingProgressGap = 6;
+  static const double onboardingStepMark = 14;
+  static const double onboardingSkipHeight = 32;
+  static const double onboardingPreviewHeight = 228;
+  static const double onboardingPreviewHeightCompact = 176;
+  static const double onboardingPreviewMinHeight = 148;
+  static const double onboardingSlideTextReserve = 196;
+  static const double onboardingScrimMidStop = 0.45;
+  static const double onboardingCorner = 16;
+  static const double onboardingCornerRadius = 8;
+  static const double onboardingCornerStroke = 1.5;
+  static const double onboardingBracketInset = 1;
+  static const double onboardingDot = 6;
+  static const double onboardingDotActive = 18;
+  static const double onboardingButtonHeight = 52;
+  static const double onboardingCompactHeight = 700;
 }
