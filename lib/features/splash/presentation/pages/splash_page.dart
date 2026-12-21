@@ -6,7 +6,6 @@ import 'package:go_router/go_router.dart';
 
 import '../../../../core/constants/app_constants.dart';
 import '../../../../core/di/injection.dart';
-import '../../../../core/router/route_paths.dart';
 import '../../../../core/theme/venuz_colors.dart';
 import '../../../../core/theme/venuz_radii.dart';
 import '../../../../core/theme/venuz_spacing.dart';
@@ -61,9 +60,7 @@ class _SplashViewState extends State<SplashView> {
       listenWhen: (previous, current) =>
           previous.status != current.status && current.isCompleted,
       listener: (context, state) {
-        context.go(
-          state.onboardingCompleted ? RoutePaths.home : RoutePaths.onboarding,
-        );
+        context.go(state.nextRoute);
       },
       builder: (context, state) {
         if (state.isCompleted && !_didNavigate) {
@@ -72,11 +69,7 @@ class _SplashViewState extends State<SplashView> {
             if (!context.mounted) {
               return;
             }
-            context.go(
-              state.onboardingCompleted
-                  ? RoutePaths.home
-                  : RoutePaths.onboarding,
-            );
+            context.go(state.nextRoute);
           });
         }
         return AnnotatedRegion<SystemUiOverlayStyle>(

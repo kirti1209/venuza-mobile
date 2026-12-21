@@ -6,12 +6,11 @@ enum AppEnvironment { dev, staging, prod }
 /// Selected at compile time via `--dart-define=APP_ENV=<value>`, or set by a
 /// flavor entry point through [initialize].
 /// Supported values: `dev`, `staging`, `prod`.
-/// Defaults to [AppEnvironment.dev] when unset or unrecognized.
+///
+/// Fail-closed: missing or unrecognized values do **not** become `dev`.
+/// Demo authentication may only run when the environment is explicitly `dev`.
 abstract final class EnvConfig {
-  static const String _definedEnv = String.fromEnvironment(
-    'APP_ENV',
-    defaultValue: 'dev',
-  );
+  static const String _definedEnv = String.fromEnvironment('APP_ENV');
 
   static AppEnvironment? _override;
 
@@ -23,14 +22,36 @@ abstract final class EnvConfig {
     _override = environment;
   }
 
+  /// Clears a previous [initialize] override. Intended for unit tests.
+  static void resetForTest() {
+    _override = null;
+  }
+
+  /// Whether a supported environment has been selected.
+  static bool get isConfigured => currentOrNull != null;
+
+  /// Active environment, or `null` when missing/unrecognized.
+  static AppEnvironment? get currentOrNull => _override ?? resolve(_definedEnv);
+
   /// Active environment derived from a flavor entry point or `APP_ENV`.
-  static AppEnvironment get current => _override ?? resolve(_definedEnv);
+  ///
+  /// Throws when the environment has not been explicitly configured.
+  static AppEnvironment get current {
+    final value = currentOrNull;
+    if (value == null) {
+      throw StateError(
+        'APP_ENV must be explicitly set to dev, staging, or prod '
+        '(or use a flavor entry point).',
+      );
+    }
+    return value;
+  }
 
-  static bool get isDev => current == AppEnvironment.dev;
+  static bool get isDev => currentOrNull == AppEnvironment.dev;
 
-  static bool get isStaging => current == AppEnvironment.staging;
+  static bool get isStaging => currentOrNull == AppEnvironment.staging;
 
-  static bool get isProd => current == AppEnvironment.prod;
+  static bool get isProd => currentOrNull == AppEnvironment.prod;
 
   /// Development network logging is enabled only for the `dev` environment.
   static bool get enableNetworkLogging => isDev;
@@ -40,26 +61,29 @@ abstract final class EnvConfig {
 
   /// Resolves a raw environment name to [AppEnvironment].
   ///
-  /// Exposed for unit tests; production code should use [current].
-  static AppEnvironment resolve(String? value) {
+  /// Returns `null` for missing or unrecognized values (fail closed).
+  static AppEnvironment? resolve(String? value) {
     if (value == null || value.isEmpty) {
-      return AppEnvironment.dev;
+      return null;
     }
 
     switch (value.toLowerCase()) {
+      case 'dev':
+        return AppEnvironment.dev;
       case 'staging':
         return AppEnvironment.staging;
       case 'prod':
         return AppEnvironment.prod;
-      case 'dev':
       default:
-        return AppEnvironment.dev;
+        return null;
     }
   }
 
   /// Returns the placeholder API base URL for [environment].
   ///
-  /// Replace these values before connecting the app to a real backend.
+  /// These hosts are placeholders until real backend URLs are configured.
+  /// Demo authentication must never activate for staging or production, even
+  /// while the URL still contains `.example`.
   static String apiBaseUrlFor(AppEnvironment environment) {
     switch (environment) {
       case AppEnvironment.dev:

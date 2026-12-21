@@ -10,6 +10,11 @@ import '../app.dart';
 Future<void> bootstrap({AppEnvironment? environment}) async {
   if (environment != null) {
     EnvConfig.initialize(environment);
+  } else if (!EnvConfig.isConfigured) {
+    throw StateError(
+      'APP_ENV must be explicitly set to dev, staging, or prod, '
+      'or launch via lib/main_dev.dart / main_staging.dart / main_prod.dart.',
+    );
   }
   final widgetsBinding = WidgetsFlutterBinding.ensureInitialized();
   FlutterNativeSplash.preserve(widgetsBinding: widgetsBinding);

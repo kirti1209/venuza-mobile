@@ -49,3 +49,19 @@ class ForbiddenException extends AppException {
     super.cause,
   });
 }
+
+/// Raised when a feature is intentionally unavailable in this build.
+class UnsupportedException extends AppException {
+  const UnsupportedException({
+    super.message = 'This feature is not available.',
+    super.cause,
+  });
+}
+
+/// Raised when runtime configuration is missing or invalid.
+class ConfigurationException extends AppException {
+  const ConfigurationException({
+    super.message = 'Application configuration is incomplete.',
+    super.cause,
+  });
+}

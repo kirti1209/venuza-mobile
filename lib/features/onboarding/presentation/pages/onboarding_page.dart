@@ -126,7 +126,7 @@ class _OnboardingViewState extends State<OnboardingView>
           previous.pageIndex != current.pageIndex,
       listener: (context, state) {
         if (state.isCompleted) {
-          context.go(RoutePaths.home);
+          context.go(RoutePaths.login);
           return;
         }
         _syncPage(state.pageIndex);
@@ -137,7 +137,7 @@ class _OnboardingViewState extends State<OnboardingView>
           _didNavigateHome = true;
           WidgetsBinding.instance.addPostFrameCallback((_) {
             if (context.mounted) {
-              context.go(RoutePaths.home);
+              context.go(RoutePaths.login);
             }
           });
         }

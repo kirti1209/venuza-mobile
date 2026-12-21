@@ -33,6 +33,14 @@ abstract final class ErrorMapper {
       return CacheFailure(message: error.message);
     }
 
+    if (error is UnsupportedException) {
+      return UnsupportedFailure(message: error.message);
+    }
+
+    if (error is ConfigurationException) {
+      return ConfigurationFailure(message: error.message);
+    }
+
     if (error is AppException) {
       return UnexpectedFailure(message: error.message);
     }
