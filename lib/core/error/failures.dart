@@ -32,6 +32,16 @@ final class ForbiddenFailure extends Failure {
   const ForbiddenFailure({super.message = 'Forbidden.'});
 }
 
+final class UnsupportedFailure extends Failure {
+  const UnsupportedFailure({super.message = 'This feature is not available.'});
+}
+
+final class ConfigurationFailure extends Failure {
+  const ConfigurationFailure({
+    super.message = 'Application configuration is incomplete.',
+  });
+}
+
 final class UnexpectedFailure extends Failure {
   const UnexpectedFailure({super.message = 'An unexpected error occurred.'});
 }

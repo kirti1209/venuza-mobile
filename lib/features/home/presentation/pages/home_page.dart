@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../../core/di/injection.dart';
+import '../../../../core/router/route_paths.dart';
 import '../../../../core/theme/venuz_spacing.dart';
 import '../../../../core/theme/venuz_typography.dart';
 import '../../../../i18n/strings.g.dart';
+import '../../../auth/domain/use_cases/logout_use_case.dart';
 
 /// Minimal home placeholder used to validate the application foundation.
 class HomePage extends StatelessWidget {
@@ -14,7 +18,27 @@ class HomePage extends StatelessWidget {
     final colorScheme = theme.colorScheme;
 
     return Scaffold(
-      appBar: AppBar(title: Text(t.app.name)),
+      appBar: AppBar(
+        title: Text(t.app.name),
+        actions: [
+          TextButton(
+            onPressed: () async {
+              final result = await getIt<LogoutUseCase>()();
+              if (!context.mounted) {
+                return;
+              }
+              if (result.isSuccess) {
+                context.go(RoutePaths.login);
+              } else {
+                ScaffoldMessenger.of(
+                  context,
+                ).showSnackBar(SnackBar(content: Text(t.common.errorGeneric)));
+              }
+            },
+            child: Text(t.home.logout),
+          ),
+        ],
+      ),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(VenuzaSpacing.gutterXl),

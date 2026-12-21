@@ -84,6 +84,70 @@ abstract final class VenuzaColors {
   static Color get onboardingProgressInactive =>
       primary.withValues(alpha: onboardingProgressInactiveOpacity);
 
+  /// Auth and location reference translucency.
+  static const double authGlowOpacity = 0.10;
+  static const double authHeroImageOpacity = 0.25;
+  static const double authHeroScrimMidOpacity = 0.85;
+  static const double authHeroScrimEndOpacity = 0.60;
+  static const double authLogoBorderOpacity = 0.40;
+  static const double authLogoFillOpacity = 0.90;
+  static const double authErrorBorderOpacity = 0.40;
+  static const double authOtpRingOpacity = 0.40;
+  static const double authRadarOuterOpacity = 0.50;
+  static const double authRadarMidOpacity = 0.30;
+  static const double authRadarInnerFillOpacity = 0.10;
+  static const double authRadarInnerBorderOpacity = 0.40;
+  static const double authSuccessGlowOpacity = 0.10;
+  static const double authCityMetaOpacity = 0.80;
+  static const double authCityMetaMutedOpacity = 0.75;
+
+  static Color get authGlowPrimary =>
+      primary.withValues(alpha: authGlowOpacity);
+
+  static Color get authGlowSecondary =>
+      secondary.withValues(alpha: authGlowOpacity);
+
+  static Color get authLogoBorder =>
+      primary.withValues(alpha: authLogoBorderOpacity);
+
+  static Color get authSecondaryBorder =>
+      secondary.withValues(alpha: authLogoBorderOpacity);
+
+  static Color get authLogoFill =>
+      surfaceContainerHigh.withValues(alpha: authLogoFillOpacity);
+
+  static Color get authErrorBorder =>
+      error.withValues(alpha: authErrorBorderOpacity);
+
+  static Color get authSuccessBorder =>
+      available.withValues(alpha: authErrorBorderOpacity);
+
+  static Color get authOtpRing =>
+      outlineVariant.withValues(alpha: authOtpRingOpacity);
+
+  static Color get authSuccessGlow =>
+      available.withValues(alpha: authSuccessGlowOpacity);
+
+  static Color get authRadarOuter =>
+      outlineVariant.withValues(alpha: authRadarOuterOpacity);
+
+  static Color get authRadarMid =>
+      secondary.withValues(alpha: authRadarMidOpacity);
+
+  static Color get authRadarInnerFill =>
+      secondary.withValues(alpha: authRadarInnerFillOpacity);
+
+  static Color get authRadarInnerBorder =>
+      secondary.withValues(alpha: authRadarInnerBorderOpacity);
+
+  static Color get authHeroScrimStart => surfaceDim;
+
+  static Color get authHeroScrimMid =>
+      surfaceDim.withValues(alpha: authHeroScrimMidOpacity);
+
+  static Color get authHeroScrimEnd =>
+      surfaceDim.withValues(alpha: authHeroScrimEndOpacity);
+
   /// Material 3 [ColorScheme] for the dark-first Venuza theme.
   static const ColorScheme darkColorScheme = ColorScheme(
     brightness: Brightness.dark,

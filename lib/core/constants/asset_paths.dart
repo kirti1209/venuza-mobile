@@ -22,4 +22,6 @@ abstract final class AssetPaths {
       'assets/images/onboarding_seat_entry.jpg';
   static const String onboardingSightlineStadium =
       'assets/images/onboarding_sightline_stadium.jpg';
+
+  static const String loginHeroVenue = 'assets/images/login_hero_venue.jpg';
 }

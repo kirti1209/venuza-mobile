@@ -6,7 +6,8 @@ plugins {
 
 android {
     namespace = "com.venuza.app.venuza"
-    compileSdk = flutter.compileSdkVersion
+    // permission_handler_android requires API 37+.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

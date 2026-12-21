@@ -90,6 +90,12 @@ abstract final class VenuzaTypography {
   /// Splash loading label tracking from the splash reference (`tracking-wider`).
   static const double splashLoadingTracking = 0.55;
 
+  /// Uppercase eyebrow tracking from the auth reference (`tracking-wider`).
+  static const double authEyebrowTracking = 0.8;
+
+  /// Recovery-code tracking from the forgot-password reference.
+  static const double authRecoveryTracking = 4;
+
   // Mono
   static TextStyle get monoMd => _token(
     size: 14,

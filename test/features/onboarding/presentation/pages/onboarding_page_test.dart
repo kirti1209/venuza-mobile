@@ -62,7 +62,9 @@ void main() {
       CheckOnboardingStatusUseCase(repository),
       CompleteOnboardingUseCase(repository),
     )..add(const OnboardingStarted());
-    addTearDown(bloc.close);
+    addTearDown(() {
+      bloc.close();
+    });
 
     if (routeToHome) {
       final router = GoRouter(
@@ -74,8 +76,8 @@ void main() {
                 BlocProvider.value(value: bloc, child: const OnboardingView()),
           ),
           GoRoute(
-            path: RoutePaths.home,
-            builder: (context, state) => const Text('home'),
+            path: RoutePaths.login,
+            builder: (context, state) => const Text('login'),
           ),
         ],
       );
@@ -105,7 +107,7 @@ void main() {
     return bloc;
   }
 
-  testWidgets('renders the first onboarding page and can skip to home', (
+  testWidgets('renders the first onboarding page and can skip to login', (
     tester,
   ) async {
     final repository = _MemoryOnboardingRepository();
@@ -120,7 +122,7 @@ void main() {
     await tester.pump();
     await tester.pump();
 
-    expect(find.text('home'), findsOneWidget);
+    expect(find.text('login'), findsOneWidget);
     expect(repository.completed, isTrue);
   });
 
@@ -142,7 +144,7 @@ void main() {
     await tester.pump();
     await tester.pump();
 
-    expect(find.text('home'), findsOneWidget);
+    expect(find.text('login'), findsOneWidget);
     expect(repository.completed, isTrue);
   });
 
@@ -213,7 +215,7 @@ void main() {
     await tester.pump();
     await tester.pump();
 
-    expect(find.text('home'), findsOneWidget);
+    expect(find.text('login'), findsOneWidget);
     expect(repository.completed, isTrue);
   });
 
@@ -224,7 +226,7 @@ void main() {
     await pumpOnboarding(tester, repository: repository, routeToHome: true);
     await tester.pump();
 
-    expect(find.text('home'), findsOneWidget);
+    expect(find.text('login'), findsOneWidget);
     expect(find.text(t.onboarding.skip), findsNothing);
   });
 

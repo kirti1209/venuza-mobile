@@ -3,45 +3,43 @@ import 'package:venuza/core/config/app_config.dart';
 import 'package:venuza/core/config/env_config.dart';
 
 void main() {
+  tearDown(EnvConfig.resetForTest);
+
   group('EnvConfig.resolve', () {
-    test('defaults to dev when value is null', () {
-      expect(EnvConfig.resolve(null), AppEnvironment.dev);
+    test('returns null when value is missing', () {
+      expect(EnvConfig.resolve(null), isNull);
+      expect(EnvConfig.resolve(''), isNull);
     });
 
-    test('defaults to dev when value is empty', () {
-      expect(EnvConfig.resolve(''), AppEnvironment.dev);
+    test('returns null for unrecognized values', () {
+      expect(EnvConfig.resolve('local'), isNull);
+      expect(EnvConfig.resolve('qa'), isNull);
+      expect(EnvConfig.resolve('development'), isNull);
+      expect(EnvConfig.resolve('production'), isNull);
     });
 
-    test('defaults to dev for unrecognized values', () {
-      expect(EnvConfig.resolve('local'), AppEnvironment.dev);
-      expect(EnvConfig.resolve('qa'), AppEnvironment.dev);
-      expect(EnvConfig.resolve('development'), AppEnvironment.dev);
-      expect(EnvConfig.resolve('production'), AppEnvironment.dev);
-    });
-
-    test('selects dev', () {
+    test('selects supported environments', () {
       expect(EnvConfig.resolve('dev'), AppEnvironment.dev);
       expect(EnvConfig.resolve('Dev'), AppEnvironment.dev);
-    });
-
-    test('selects staging', () {
       expect(EnvConfig.resolve('staging'), AppEnvironment.staging);
-      expect(EnvConfig.resolve('Staging'), AppEnvironment.staging);
-    });
-
-    test('selects prod', () {
       expect(EnvConfig.resolve('prod'), AppEnvironment.prod);
-      expect(EnvConfig.resolve('Prod'), AppEnvironment.prod);
     });
   });
 
   group('EnvConfig.current', () {
-    test('defaults to dev when APP_ENV is not provided', () {
-      expect(EnvConfig.current, AppEnvironment.dev);
-      expect(EnvConfig.isDev, isTrue);
-      expect(EnvConfig.isStaging, isFalse);
-      expect(EnvConfig.isProd, isFalse);
-      expect(EnvConfig.enableNetworkLogging, isTrue);
+    test('throws when the environment is not configured', () {
+      EnvConfig.resetForTest();
+      expect(() => EnvConfig.current, throwsStateError);
+      expect(EnvConfig.isConfigured, isFalse);
+      expect(EnvConfig.isDev, isFalse);
+    });
+
+    test('uses an explicit initialize override', () {
+      EnvConfig.initialize(AppEnvironment.staging);
+      expect(EnvConfig.current, AppEnvironment.staging);
+      expect(EnvConfig.isStaging, isTrue);
+      expect(EnvConfig.isDev, isFalse);
+      expect(EnvConfig.enableNetworkLogging, isFalse);
     });
   });
 
@@ -64,6 +62,7 @@ void main() {
 
   group('AppConfig.fromEnvironment', () {
     test('uses the active environment API base URL', () {
+      EnvConfig.initialize(AppEnvironment.dev);
       expect(AppConfig.fromEnvironment().apiBaseUrl, EnvConfig.apiBaseUrl);
     });
   });

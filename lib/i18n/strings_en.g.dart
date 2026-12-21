@@ -366,62 +366,311 @@ class Translations$auth$en {
 
 	// Translations
 
+	/// en: 'VENUZA PASS ACCESS'
+	String get passAccess => 'VENUZA PASS ACCESS';
+
 	/// en: 'Welcome back'
 	String get loginTitle => 'Welcome back';
 
-	/// en: 'Sign in to continue booking.'
-	String get loginSubtitle => 'Sign in to continue booking.';
+	/// en: 'Sign in for passes, seat views & saved venues.'
+	String get loginSubtitle => 'Sign in for passes, seat views & saved venues.';
 
-	/// en: 'Create your account'
-	String get registerTitle => 'Create your account';
+	/// en: 'Email or Phone Number'
+	String get identifierLabel => 'Email or Phone Number';
 
-	/// en: 'Join Venuza in a few steps.'
-	String get registerSubtitle => 'Join Venuza in a few steps.';
+	/// en: 'you@example.com or +91...'
+	String get identifierHint => 'you@example.com or +91...';
 
-	/// en: 'Email'
-	String get emailLabel => 'Email';
+	/// en: 'Email Address'
+	String get emailLabel => 'Email Address';
+
+	/// en: 'you@example.com'
+	String get emailHint => 'you@example.com';
 
 	/// en: 'Password'
 	String get passwordLabel => 'Password';
 
-	/// en: 'Phone number'
-	String get phoneLabel => 'Phone number';
+	/// en: 'Enter password'
+	String get passwordHint => 'Enter password';
+
+	/// en: 'Minimum 8 characters'
+	String get passwordMinHint => 'Minimum 8 characters';
+
+	/// en: 'Confirm Password'
+	String get confirmPasswordLabel => 'Confirm Password';
+
+	/// en: 'Re-enter password'
+	String get confirmPasswordHint => 'Re-enter password';
+
+	/// en: 'Mobile Number'
+	String get phoneLabel => 'Mobile Number';
+
+	/// en: '+91 98450 12345'
+	String get phoneHint => '+91 98450 12345';
+
+	/// en: 'Full Name'
+	String get fullNameLabel => 'Full Name';
+
+	/// en: 'Enter your full name'
+	String get fullNameHint => 'Enter your full name';
 
 	/// en: 'Forgot password?'
 	String get forgotPassword => 'Forgot password?';
 
-	/// en: 'Sign in'
-	String get signIn => 'Sign in';
+	/// en: 'Continue'
+	String get continueAction => 'Continue';
 
-	/// en: 'Sign up'
-	String get signUp => 'Sign up';
+	/// en: 'OR CONTINUE WITH'
+	String get orContinueWith => 'OR CONTINUE WITH';
 
-	/// en: 'Create account'
-	String get createAccount => 'Create account';
+	/// en: 'Google'
+	String get google => 'Google';
 
-	/// en: 'Phone verification'
-	String get otpTitle => 'Phone verification';
+	/// en: 'Apple'
+	String get apple => 'Apple';
 
-	/// en: 'Enter the 6-digit code we sent you.'
-	String get otpSubtitle => 'Enter the 6-digit code we sent you.';
+	/// en: 'New to Venuza?'
+	String get newToVenuza => 'New to Venuza?';
+
+	/// en: 'Create Account'
+	String get createAccount => 'Create Account';
+
+	/// en: 'Already have an account?'
+	String get alreadyHaveAccount => 'Already have an account?';
+
+	/// en: 'Sign In'
+	String get signIn => 'Sign In';
+
+	/// en: 'Create your account'
+	String get registerTitle => 'Create your account';
+
+	/// en: 'Save favorite venues, lock seats, and store QR passes.'
+	String get registerSubtitle => 'Save favorite venues, lock seats, and store QR passes.';
+
+	/// en: 'STEP $current OF $total'
+	String stepLabel({required Object current, required Object total}) => 'STEP ${current} OF ${total}';
+
+	/// en: 'I agree to Venuza's '
+	String get termsPrefix => 'I agree to Venuza\'s ';
+
+	/// en: 'Terms of Service'
+	String get termsOfService => 'Terms of Service';
+
+	/// en: ' and '
+	String get termsAnd => ' and ';
+
+	/// en: 'Privacy Policy'
+	String get privacyPolicy => 'Privacy Policy';
+
+	/// en: '.'
+	String get termsSuffix => '.';
+
+	/// en: 'Weak · Use 8+ characters, 1 uppercase, and 1 number'
+	String get passwordWeak => 'Weak · Use 8+ characters, 1 uppercase, and 1 number';
+
+	/// en: 'Medium · Add 1 uppercase and 1 number'
+	String get passwordMedium => 'Medium · Add 1 uppercase and 1 number';
+
+	/// en: 'Strong · 8+ characters, 1 uppercase, and 1 number'
+	String get passwordStrong => 'Strong · 8+ characters, 1 uppercase, and 1 number';
+
+	/// en: 'STEP 2 OF 2 · SMS SECURITY'
+	String get otpEyebrow => 'STEP 2 OF 2 · SMS SECURITY';
+
+	/// en: 'Verify your mobile'
+	String get otpTitle => 'Verify your mobile';
+
+	/// en: 'We sent a 6-digit verification code to '
+	String get otpSubtitleLead => 'We sent a 6-digit verification code to ';
+
+	/// en: '.'
+	String get otpSubtitleTail => '.';
+
+	/// en: 'Enter 6-digit OTP'
+	String get otpLabel => 'Enter 6-digit OTP';
+
+	/// en: 'OTP digit $index'
+	String otpDigitLabel({required Object index}) => 'OTP digit ${index}';
+
+	/// en: 'Didn't receive the code?'
+	String get otpDidNotReceive => 'Didn\'t receive the code?';
 
 	/// en: 'Resend code'
 	String get otpResend => 'Resend code';
 
-	/// en: 'Reset password'
-	String get forgotTitle => 'Reset password';
+	/// en: 'Resend in $time'
+	String otpResendIn({required Object time}) => 'Resend in ${time}';
 
-	/// en: 'Enter your account email or phone.'
-	String get forgotIdentify => 'Enter your account email or phone.';
+	/// en: 'Verify & Create Account'
+	String get otpVerify => 'Verify & Create Account';
 
-	/// en: 'Enter the verification code.'
-	String get forgotCode => 'Enter the verification code.';
+	/// en: 'Account Verified'
+	String get otpVerifiedTitle => 'Account Verified';
 
-	/// en: 'Choose a new password.'
-	String get forgotNewPassword => 'Choose a new password.';
+	/// en: 'Your mobile number is confirmed. Next, set your city to discover nearby venues.'
+	String get otpVerifiedBody => 'Your mobile number is confirmed. Next, set your city to discover nearby venues.';
 
-	/// en: 'Your password has been updated.'
-	String get forgotDone => 'Your password has been updated.';
+	/// en: 'Continue to Venuza'
+	String get otpContinue => 'Continue to Venuza';
+
+	/// en: 'Re-enter your password to finish creating your account after restarting the app.'
+	String get otpPasswordHint => 'Re-enter your password to finish creating your account after restarting the app.';
+
+	/// en: 'Country code'
+	String get countryCodeLabel => 'Country code';
+
+	/// en: 'Mobile number'
+	String get mobileNumberLabel => 'Mobile number';
+
+	/// en: 'Google and Apple sign-in are not available yet.'
+	String get socialUnavailable => 'Google and Apple sign-in are not available yet.';
+
+	/// en: 'Preparing verification…'
+	String get loadingOtp => 'Preparing verification…';
+
+	/// en: '+91 IN'
+	String get countryIn => '+91 IN';
+
+	/// en: '+1 US'
+	String get countryUs => '+1 US';
+
+	/// en: '+44 UK'
+	String get countryUk => '+44 UK';
+
+	/// en: 'Reset your password'
+	String get forgotTitle => 'Reset your password';
+
+	/// en: 'Enter your registered email or mobile number to receive a recovery code.'
+	String get forgotIdentify => 'Enter your registered email or mobile number to receive a recovery code.';
+
+	/// en: 'Send Recovery Code'
+	String get sendRecoveryCode => 'Send Recovery Code';
+
+	/// en: 'Enter recovery code'
+	String get forgotCodeTitle => 'Enter recovery code';
+
+	/// en: 'Enter the 6-digit code sent to $identifier.'
+	String forgotCodeBody({required Object identifier}) => 'Enter the 6-digit code sent to ${identifier}.';
+
+	/// en: 'Recovery code'
+	String get recoveryCodeLabel => 'Recovery code';
+
+	/// en: 'Verify Code'
+	String get verifyCode => 'Verify Code';
+
+	/// en: 'Create new password'
+	String get forgotNewPasswordTitle => 'Create new password';
+
+	/// en: 'Choose a strong password with at least 8 characters.'
+	String get forgotNewPasswordBody => 'Choose a strong password with at least 8 characters.';
+
+	/// en: 'New Password'
+	String get newPasswordLabel => 'New Password';
+
+	/// en: 'Confirm New Password'
+	String get confirmNewPasswordLabel => 'Confirm New Password';
+
+	/// en: 'Update Password'
+	String get updatePassword => 'Update Password';
+
+	/// en: 'Password Updated'
+	String get forgotDoneTitle => 'Password Updated';
+
+	/// en: 'You can now sign in with your new password.'
+	String get forgotDoneBody => 'You can now sign in with your new password.';
+
+	/// en: 'Back to Login'
+	String get backToLogin => 'Back to Login';
+
+	/// en: '1. Find'
+	String get recoveryStepFind => '1. Find';
+
+	/// en: '2. Code'
+	String get recoveryStepCode => '2. Code';
+
+	/// en: '3. New'
+	String get recoveryStepNew => '3. New';
+
+	/// en: '4. Done'
+	String get recoveryStepDone => '4. Done';
+
+	/// en: 'Toggle password visibility'
+	String get togglePasswordVisibility => 'Toggle password visibility';
+
+	/// en: 'Back to login'
+	String get backToLoginSemantics => 'Back to login';
+
+	/// en: 'Back to registration'
+	String get backToRegisterSemantics => 'Back to registration';
+
+	/// en: 'Incorrect email or password. Check your credentials and try again.'
+	String get invalidCredentials => 'Incorrect email or password. Check your credentials and try again.';
+
+	/// en: 'Invalid or expired OTP. Request a new code and try again.'
+	String get invalidOtp => 'Invalid or expired OTP. Request a new code and try again.';
+
+	/// en: 'Invalid or expired recovery code. Request a new code and try again.'
+	String get invalidRecoveryCode => 'Invalid or expired recovery code. Request a new code and try again.';
+
+	/// en: 'Enter your email or phone number.'
+	String get identifierRequired => 'Enter your email or phone number.';
+
+	/// en: 'Enter a valid email or phone number.'
+	String get identifierInvalid => 'Enter a valid email or phone number.';
+
+	/// en: 'Enter your password.'
+	String get passwordRequired => 'Enter your password.';
+
+	/// en: 'Enter your full name.'
+	String get fullNameRequired => 'Enter your full name.';
+
+	/// en: 'Enter your full name.'
+	String get fullNameInvalid => 'Enter your full name.';
+
+	/// en: 'Enter your email address.'
+	String get emailRequired => 'Enter your email address.';
+
+	/// en: 'Enter a valid email address.'
+	String get emailInvalid => 'Enter a valid email address.';
+
+	/// en: 'Enter your mobile number.'
+	String get phoneRequired => 'Enter your mobile number.';
+
+	/// en: 'Enter a valid mobile number.'
+	String get phoneInvalid => 'Enter a valid mobile number.';
+
+	/// en: 'Use at least 8 characters, 1 uppercase letter, and 1 number.'
+	String get passwordInvalid => 'Use at least 8 characters, 1 uppercase letter, and 1 number.';
+
+	/// en: 'Re-enter your password.'
+	String get confirmPasswordRequired => 'Re-enter your password.';
+
+	/// en: 'Passwords do not match.'
+	String get confirmPasswordMismatch => 'Passwords do not match.';
+
+	/// en: 'Agree to the Terms of Service and Privacy Policy to continue.'
+	String get termsRequired => 'Agree to the Terms of Service and Privacy Policy to continue.';
+
+	/// en: 'Enter the 6-digit OTP.'
+	String get otpRequired => 'Enter the 6-digit OTP.';
+
+	/// en: 'Enter the 6-digit OTP.'
+	String get otpInvalid => 'Enter the 6-digit OTP.';
+
+	/// en: 'Enter the 6-digit recovery code.'
+	String get recoveryCodeRequired => 'Enter the 6-digit recovery code.';
+
+	/// en: 'Enter the 6-digit recovery code.'
+	String get recoveryCodeInvalid => 'Enter the 6-digit recovery code.';
+
+	/// en: 'An account already exists for this email or phone.'
+	String get accountExists => 'An account already exists for this email or phone.';
+
+	/// en: 'No account matches that email or phone number.'
+	String get accountNotFound => 'No account matches that email or phone number.';
+
+	/// en: 'This feature is not available yet.'
+	String get featureUnavailable => 'This feature is not available yet.';
 }
 
 // Path: location
@@ -432,23 +681,62 @@ class Translations$location$en {
 
 	// Translations
 
-	/// en: 'Enable location'
-	String get title => 'Enable location';
+	/// en: 'Find venues near you'
+	String get title => 'Find venues near you';
 
-	/// en: 'We'll show events and venues near you.'
-	String get subtitle => 'We\'ll show events and venues near you.';
+	/// en: 'Enable location to see nearby stadiums, concerts, and cinema showtimes—or pick your city below.'
+	String get subtitle => 'Enable location to see nearby stadiums, concerts, and cinema showtimes—or pick your city below.';
 
-	/// en: 'Or choose your city'
-	String get selectCity => 'Or choose your city';
+	/// en: 'OR CHOOSE CITY MANUALLY'
+	String get selectCity => 'OR CHOOSE CITY MANUALLY';
 
-	/// en: 'Allow location'
-	String get allowLocation => 'Allow location';
+	/// en: 'Allow Location Access'
+	String get allowLocation => 'Allow Location Access';
+
+	/// en: 'Skip for now'
+	String get skip => 'Skip for now';
 
 	/// en: 'Location access denied'
 	String get deniedTitle => 'Location access denied';
 
-	/// en: 'You can still browse by selecting a city.'
-	String get deniedBody => 'You can still browse by selecting a city.';
+	/// en: 'No problem—select your city manually below to continue browsing Venuza.'
+	String get deniedBody => 'No problem—select your city manually below to continue browsing Venuza.';
+
+	/// en: 'Location access is turned off'
+	String get permanentlyDeniedTitle => 'Location access is turned off';
+
+	/// en: 'Enable location for Venuza in system settings, or choose a city manually below.'
+	String get permanentlyDeniedBody => 'Enable location for Venuza in system settings, or choose a city manually below.';
+
+	/// en: 'Open Settings'
+	String get openSettings => 'Open Settings';
+
+	/// en: 'Bengaluru'
+	String get cityBengaluru => 'Bengaluru';
+
+	/// en: 'Mumbai'
+	String get cityMumbai => 'Mumbai';
+
+	/// en: 'Delhi NCR'
+	String get cityDelhiNcr => 'Delhi NCR';
+
+	/// en: '$city selected'
+	String citySelectedSemantics({required Object city}) => '${city} selected';
+
+	/// en: '$city'
+	String cityUnselectedSemantics({required Object city}) => '${city}';
+
+	/// en: '$count venues'
+	String venuesCount({required Object count}) => '${count} venues';
+
+	/// en: 'Stadium'
+	String get pinStadium => 'Stadium';
+
+	/// en: 'IMAX'
+	String get pinImax => 'IMAX';
+
+	/// en: 'Sign out and return to login'
+	String get backSemantics => 'Sign out and return to login';
 }
 
 // Path: home
@@ -464,6 +752,9 @@ class Translations$home$en {
 
 	/// en: 'Ticket booking foundation is ready.'
 	String get foundationReady => 'Ticket booking foundation is ready.';
+
+	/// en: 'Log out'
+	String get logout => 'Log out';
 
 	/// en: 'Preview your seat view'
 	String get sightlineBanner => 'Preview your seat view';
@@ -980,33 +1271,130 @@ extension on Translations {
 			'onboarding.step3Stat2Value' => '18° Elevation',
 			'onboarding.step3Stat3Label' => 'Seat',
 			'onboarding.step3Stat3Value' => 'Row 12 · #18',
+			'auth.passAccess' => 'VENUZA PASS ACCESS',
 			'auth.loginTitle' => 'Welcome back',
-			'auth.loginSubtitle' => 'Sign in to continue booking.',
-			'auth.registerTitle' => 'Create your account',
-			'auth.registerSubtitle' => 'Join Venuza in a few steps.',
-			'auth.emailLabel' => 'Email',
+			'auth.loginSubtitle' => 'Sign in for passes, seat views & saved venues.',
+			'auth.identifierLabel' => 'Email or Phone Number',
+			'auth.identifierHint' => 'you@example.com or +91...',
+			'auth.emailLabel' => 'Email Address',
+			'auth.emailHint' => 'you@example.com',
 			'auth.passwordLabel' => 'Password',
-			'auth.phoneLabel' => 'Phone number',
+			'auth.passwordHint' => 'Enter password',
+			'auth.passwordMinHint' => 'Minimum 8 characters',
+			'auth.confirmPasswordLabel' => 'Confirm Password',
+			'auth.confirmPasswordHint' => 'Re-enter password',
+			'auth.phoneLabel' => 'Mobile Number',
+			'auth.phoneHint' => '+91 98450 12345',
+			'auth.fullNameLabel' => 'Full Name',
+			'auth.fullNameHint' => 'Enter your full name',
 			'auth.forgotPassword' => 'Forgot password?',
-			'auth.signIn' => 'Sign in',
-			'auth.signUp' => 'Sign up',
-			'auth.createAccount' => 'Create account',
-			'auth.otpTitle' => 'Phone verification',
-			'auth.otpSubtitle' => 'Enter the 6-digit code we sent you.',
+			'auth.continueAction' => 'Continue',
+			'auth.orContinueWith' => 'OR CONTINUE WITH',
+			'auth.google' => 'Google',
+			'auth.apple' => 'Apple',
+			'auth.newToVenuza' => 'New to Venuza?',
+			'auth.createAccount' => 'Create Account',
+			'auth.alreadyHaveAccount' => 'Already have an account?',
+			'auth.signIn' => 'Sign In',
+			'auth.registerTitle' => 'Create your account',
+			'auth.registerSubtitle' => 'Save favorite venues, lock seats, and store QR passes.',
+			'auth.stepLabel' => ({required Object current, required Object total}) => 'STEP ${current} OF ${total}',
+			'auth.termsPrefix' => 'I agree to Venuza\'s ',
+			'auth.termsOfService' => 'Terms of Service',
+			'auth.termsAnd' => ' and ',
+			'auth.privacyPolicy' => 'Privacy Policy',
+			'auth.termsSuffix' => '.',
+			'auth.passwordWeak' => 'Weak · Use 8+ characters, 1 uppercase, and 1 number',
+			'auth.passwordMedium' => 'Medium · Add 1 uppercase and 1 number',
+			'auth.passwordStrong' => 'Strong · 8+ characters, 1 uppercase, and 1 number',
+			'auth.otpEyebrow' => 'STEP 2 OF 2 · SMS SECURITY',
+			'auth.otpTitle' => 'Verify your mobile',
+			'auth.otpSubtitleLead' => 'We sent a 6-digit verification code to ',
+			'auth.otpSubtitleTail' => '.',
+			'auth.otpLabel' => 'Enter 6-digit OTP',
+			'auth.otpDigitLabel' => ({required Object index}) => 'OTP digit ${index}',
+			'auth.otpDidNotReceive' => 'Didn\'t receive the code?',
 			'auth.otpResend' => 'Resend code',
-			'auth.forgotTitle' => 'Reset password',
-			'auth.forgotIdentify' => 'Enter your account email or phone.',
-			'auth.forgotCode' => 'Enter the verification code.',
-			'auth.forgotNewPassword' => 'Choose a new password.',
-			'auth.forgotDone' => 'Your password has been updated.',
-			'location.title' => 'Enable location',
-			'location.subtitle' => 'We\'ll show events and venues near you.',
-			'location.selectCity' => 'Or choose your city',
-			'location.allowLocation' => 'Allow location',
+			'auth.otpResendIn' => ({required Object time}) => 'Resend in ${time}',
+			'auth.otpVerify' => 'Verify & Create Account',
+			'auth.otpVerifiedTitle' => 'Account Verified',
+			'auth.otpVerifiedBody' => 'Your mobile number is confirmed. Next, set your city to discover nearby venues.',
+			'auth.otpContinue' => 'Continue to Venuza',
+			'auth.otpPasswordHint' => 'Re-enter your password to finish creating your account after restarting the app.',
+			'auth.countryCodeLabel' => 'Country code',
+			'auth.mobileNumberLabel' => 'Mobile number',
+			'auth.socialUnavailable' => 'Google and Apple sign-in are not available yet.',
+			'auth.loadingOtp' => 'Preparing verification…',
+			'auth.countryIn' => '+91 IN',
+			'auth.countryUs' => '+1 US',
+			'auth.countryUk' => '+44 UK',
+			'auth.forgotTitle' => 'Reset your password',
+			'auth.forgotIdentify' => 'Enter your registered email or mobile number to receive a recovery code.',
+			'auth.sendRecoveryCode' => 'Send Recovery Code',
+			'auth.forgotCodeTitle' => 'Enter recovery code',
+			'auth.forgotCodeBody' => ({required Object identifier}) => 'Enter the 6-digit code sent to ${identifier}.',
+			'auth.recoveryCodeLabel' => 'Recovery code',
+			'auth.verifyCode' => 'Verify Code',
+			'auth.forgotNewPasswordTitle' => 'Create new password',
+			'auth.forgotNewPasswordBody' => 'Choose a strong password with at least 8 characters.',
+			'auth.newPasswordLabel' => 'New Password',
+			'auth.confirmNewPasswordLabel' => 'Confirm New Password',
+			'auth.updatePassword' => 'Update Password',
+			'auth.forgotDoneTitle' => 'Password Updated',
+			'auth.forgotDoneBody' => 'You can now sign in with your new password.',
+			'auth.backToLogin' => 'Back to Login',
+			'auth.recoveryStepFind' => '1. Find',
+			'auth.recoveryStepCode' => '2. Code',
+			'auth.recoveryStepNew' => '3. New',
+			'auth.recoveryStepDone' => '4. Done',
+			'auth.togglePasswordVisibility' => 'Toggle password visibility',
+			'auth.backToLoginSemantics' => 'Back to login',
+			'auth.backToRegisterSemantics' => 'Back to registration',
+			'auth.invalidCredentials' => 'Incorrect email or password. Check your credentials and try again.',
+			'auth.invalidOtp' => 'Invalid or expired OTP. Request a new code and try again.',
+			'auth.invalidRecoveryCode' => 'Invalid or expired recovery code. Request a new code and try again.',
+			'auth.identifierRequired' => 'Enter your email or phone number.',
+			'auth.identifierInvalid' => 'Enter a valid email or phone number.',
+			'auth.passwordRequired' => 'Enter your password.',
+			'auth.fullNameRequired' => 'Enter your full name.',
+			'auth.fullNameInvalid' => 'Enter your full name.',
+			'auth.emailRequired' => 'Enter your email address.',
+			'auth.emailInvalid' => 'Enter a valid email address.',
+			'auth.phoneRequired' => 'Enter your mobile number.',
+			'auth.phoneInvalid' => 'Enter a valid mobile number.',
+			'auth.passwordInvalid' => 'Use at least 8 characters, 1 uppercase letter, and 1 number.',
+			'auth.confirmPasswordRequired' => 'Re-enter your password.',
+			'auth.confirmPasswordMismatch' => 'Passwords do not match.',
+			'auth.termsRequired' => 'Agree to the Terms of Service and Privacy Policy to continue.',
+			'auth.otpRequired' => 'Enter the 6-digit OTP.',
+			'auth.otpInvalid' => 'Enter the 6-digit OTP.',
+			'auth.recoveryCodeRequired' => 'Enter the 6-digit recovery code.',
+			'auth.recoveryCodeInvalid' => 'Enter the 6-digit recovery code.',
+			'auth.accountExists' => 'An account already exists for this email or phone.',
+			'auth.accountNotFound' => 'No account matches that email or phone number.',
+			'auth.featureUnavailable' => 'This feature is not available yet.',
+			'location.title' => 'Find venues near you',
+			'location.subtitle' => 'Enable location to see nearby stadiums, concerts, and cinema showtimes—or pick your city below.',
+			'location.selectCity' => 'OR CHOOSE CITY MANUALLY',
+			'location.allowLocation' => 'Allow Location Access',
+			'location.skip' => 'Skip for now',
 			'location.deniedTitle' => 'Location access denied',
-			'location.deniedBody' => 'You can still browse by selecting a city.',
+			'location.deniedBody' => 'No problem—select your city manually below to continue browsing Venuza.',
+			'location.permanentlyDeniedTitle' => 'Location access is turned off',
+			'location.permanentlyDeniedBody' => 'Enable location for Venuza in system settings, or choose a city manually below.',
+			'location.openSettings' => 'Open Settings',
+			'location.cityBengaluru' => 'Bengaluru',
+			'location.cityMumbai' => 'Mumbai',
+			'location.cityDelhiNcr' => 'Delhi NCR',
+			'location.citySelectedSemantics' => ({required Object city}) => '${city} selected',
+			'location.cityUnselectedSemantics' => ({required Object city}) => '${city}',
+			'location.venuesCount' => ({required Object count}) => '${count} venues',
+			'location.pinStadium' => 'Stadium',
+			'location.pinImax' => 'IMAX',
+			'location.backSemantics' => 'Sign out and return to login',
 			'home.welcome' => ({required Object name}) => 'Welcome to ${name}',
 			'home.foundationReady' => 'Ticket booking foundation is ready.',
+			'home.logout' => 'Log out',
 			'home.sightlineBanner' => 'Preview your seat view',
 			'home.sellingFast' => 'Selling fast',
 			'explore.title' => 'Explore',
